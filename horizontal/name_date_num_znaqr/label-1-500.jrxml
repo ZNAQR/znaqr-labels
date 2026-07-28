@@ -75,7 +75,7 @@
 					<textElement textAlignment="Center">
 						<font fontName="Arial" size="7"/>
 					</textElement>
-					<textFieldExpression><![CDATA[500+$V{REPORT_COUNT}]]></textFieldExpression>
+					<textFieldExpression><![CDATA[$V{REPORT_COUNT}]]></textFieldExpression>
 				</textField>
 				<textField pattern="HH:mm:ss">
 					<reportElement x="11" y="69" width="80" height="12" uuid="cc2fe895-f0fe-4e37-abff-8312659a36ce">
@@ -86,7 +86,8 @@
 					<textElement textAlignment="Center">
 						<font fontName="Arial" size="8"/>
 					</textElement>
-					<textFieldExpression><![CDATA[new SimpleDateFormat("yyyy-MM-dd").format(new java.util.Date())]]></textFieldExpression>
+					<textFieldExpression><![CDATA[new SimpleDateFormat("yyyy-MM-dd").format(new java.util.Date())
+]]></textFieldExpression>
 				</textField>
 			</frame>
 		</band>
